@@ -13,9 +13,9 @@ The tool was part of the Bachelor's Thesis "A Tool for Random Assignments".
 
 ## Installing
 In order to use PAW you need to add some libraries (the software was tested with the given versions of those libraries):  
- * EJML (Version 0.3)
- * SCPSolver
- * An LP Solver Pack
- * jFreechart (Version 1.0.9)
+ * [EJML](http://ejml.org/wiki/index.php?title=Main_Page) (Version 0.3)
+ * [SCPSolver](http://scpsolver.org/)
+ * An LP Solver Pack ([GLPK](https://www.gnu.org/software/glpk/) or [lp_solve](http://lpsolve.sourceforge.net/5.5/))
+ * [jFreechart](http://www.jfree.org/jfreechart/) (Version 1.0.9)
 
 Please note the respective licenses of this project and the required libraries, when using, modifying, or redistributing the tool.
