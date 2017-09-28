@@ -9,7 +9,7 @@ At this point in time it supports:
  * Adaptive Boston Mechanism
  * Popular Random Assignments
 
-The tool was part of the Bachelor's Thesis "A Tool for Random Assignments".
+The tool was part of the Bachelor's Thesis ["A Tool for Random Assignments"](https://github.com/Daedo/PAW/blob/master/Webdata/Thesis.pdf).
 
 ## Installing
 In order to use PAW you need to add some libraries (the software was tested with the given versions of those libraries):  
